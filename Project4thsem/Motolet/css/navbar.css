@@ -1,0 +1,63 @@
+/* --- HEADER & NAVIGATION FIXES --- */
+
+/* 1. Header Container Layout */
+header, .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #000000; /* Matches your dark theme */
+    position: relative;
+    z-index: 1000;
+}
+
+/* 2. Logo Styling & Alignment */
+.logo, header .logo a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+/* 3. Navigation List (Flexbox & Remove Bullets) */
+header nav ul, 
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none; /* Removes bullet points */
+    margin: 0;
+    padding: 0;
+    gap: 25px; /* Adds clean spacing between links */
+}
+
+/* 4. Navigation Links (Text Color & Reset) */
+header nav ul li a, 
+.navbar ul li a {
+    color: #ffffff !important; /* Overrides default blue link color */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover, 
+.navbar ul li a:hover {
+    color: #ff9900; /* Optional: adds a hover color accent */
+}
+
+/* 5. Login Button Alignment */
+.login-btn, header > a[href*="login"] {
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 8px 18px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #ffffff;
+    color: #e74c3c;
+}
